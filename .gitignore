@@ -1,0 +1,11 @@
+# Local football data (may be large)
+/data/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local Streamlit credentials/config
+.streamlit/secrets.toml
